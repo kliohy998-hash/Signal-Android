@@ -320,9 +320,6 @@ android {
     buildConfigField("boolean", "TRACING_ENABLED", "false")
     buildConfigField("boolean", "LINK_DEVICE_UX_ENABLED", "false")
 
-    ndk {
-      abiFilters += listOf("arm64-v8a")
-    }
     resourceConfigurations += listOf()
 
     splits {
