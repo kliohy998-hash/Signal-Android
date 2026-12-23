@@ -1,0 +1,76 @@
+name: Halis Mensagens
+
+# Build do derivado Halis Mensagens (fork de signalapp/Signal-Android).
+# Sem segredos: usa a variante playProdDebug (assinatura de teste do
+# próprio Android/Gradle) e publica o APK como artefato do run.
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'halis-mensagens'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest-8-cores
+    timeout-minutes: 180
+
+    steps:
+    - name: Free up disk space
+      run: |
+        sudo rm -rf /usr/share/dotnet
+        sudo rm -rf /usr/share/swift
+        sudo rm -rf /usr/local/.ghcup
+        sudo rm -rf /usr/local/julia*
+        sudo rm -rf /usr/local/share/chromium
+        sudo rm -rf /usr/local/share/powershell
+        df -h /
+
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        submodules: true
+        lfs: true
+
+    - name: set up JDK 21
+      uses: actions/setup-java@03ad4de0992f5dab5e18fcb136590ce7c4a0ac95 # v5
+      with:
+        distribution: temurin
+        java-version: 21
+
+    - name: Validate Gradle Wrapper
+      uses: gradle/actions/wrapper-validation@3f131e8634966bd73d06cc69884922b02e6faf92 # v6
+
+    - name: Set up Gradle
+      uses: gradle/actions/setup-gradle@3f131e8634966bd73d06cc69884922b02e6faf92 # v6
+
+    # Checks do build-logic do próprio repo (testes JVM + ktlint dos
+    # included builds). Não bloqueia o assemble: o resultado é declarado
+    # na prova do pacote entregue.
+    - name: Build-logic checks (buildQa)
+      continue-on-error: true
+      run: ./gradlew buildQa
+
+    # Variante sem segredos e sem google-services: play + prod + debug.
+    - name: Assemble Halis Mensagens (playProdDebug, arm64)
+      run: ./gradlew :app:assemblePlayProdDebug
+
+    - name: Upload APK
+      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+      with:
+        name: halis-mensagens-apk
+        path: app/build/outputs/apk/**/*.apk
+        if-no-files-found: error
+        retention-days: 7
+
+    - name: Archive reports for failed build
+      if: ${{ failure() }}
+      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+      with:
+        name: reports
+        path: |
+          **/build/reports
+          **/build/test-results
+        if-no-files-found: ignore

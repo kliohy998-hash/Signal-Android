@@ -15,10 +15,16 @@
             android:endX="54"
             android:endY="108">
           <item
-              android:color="#FF3B45FD"
+              android:color="#FF081737"
               android:offset="0"/>
           <item
-              android:color="#FF1F2AFD"
+              android:color="#FF1B3A75"
+              android:offset="0.55"/>
+          <item
+              android:color="#FF5A4470"
+              android:offset="0.8"/>
+          <item
+              android:color="#FFB85A30"
               android:offset="1"/>
         </gradient>
       </aapt:attr>

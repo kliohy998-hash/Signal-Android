@@ -1,0 +1,46 @@
+HALIS MENSAGENS — DERIVADO RENOMEADO DO SIGNAL ANDROID
+=====================================================
+
+Este projeto é um derivado renomeado ("Halis Mensagens") do projeto
+real Signal-Android, mantido pela Signal Messenger LLC (Open Whisper
+Systems e colaboradores), publicado em
+https://github.com/signalapp/Signal-Android
+
+Commit upstream pinado desta derivação:
+c05596c69b6af86bd7383ff32c30090f6d80d0d2 ("Bump version to 8.40.2", branch main)
+
+LICENÇA
+-------
+A licença que governa este projeto e sua distribuição continua sendo a
+GNU Affero General Public License v3.0 (AGPL-3.0-only), exatamente como
+no upstream. O arquivo LICENSE na raiz deste repositório foi preservado
+sem nenhuma alteração (idêntico ao upstream no commit pinado).
+Todos os avisos de copyright e créditos originais do Signal foram
+mantidos, incluindo o arquivo NOTICE upstream.
+
+O QUE MUDOU NESTA DERIVAÇÃO (somente a camada visível e de build)
+-----------------------------------------------------------------
+1. Nome visível do app ("app_name"): "Signal" -> "Halis Mensagens".
+2. Ícone principal do launcher substituído por arte Halis nova
+   (lua crescente, estrelas, sol do pôr do sol sobre colinas e fundo
+   azul-noite) nos recursos adaptativos e legados de ic_launcher.
+3. Versão: versionName "8.40.2-halis1", versionCode próprio maior que o
+   upstream (canonicalVersionCode 1801), e nome base do artefato
+   "HalisMensagens".
+4. Split de ABI restrito a arm64-v8a (APK somente para aparelhos
+   arm64, como o Galaxy A32) e heap do Gradle ajustado para o runner
+   de CI usado no build.
+5. Este arquivo HALIS-NOTICE e o workflow de CI próprio do fork.
+
+O QUE NÃO MUDOU
+---------------
+- Package/namespace original: org.thoughtcrime.securesms.
+- URLs de serviço, identidade do serviço e comportamento de registro:
+  a conta continua sendo uma conta do serviço Signal, registrada pelo
+  número de telefone somente no aparelho, por um adulto. Não existe
+  servidor, conta ou marca "Halis" substituindo o Signal.
+- Nenhuma atribuição do Signal foi removida; este derivado não é
+  afiliado nem endossado pela Signal Messenger LLC.
+
+Distribuir este derivado exige cumprir a AGPL-3.0, incluindo manter a
+licença, os créditos e disponibilizar o código-fonte correspondente.
