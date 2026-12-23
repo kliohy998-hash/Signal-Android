@@ -55,7 +55,7 @@ jobs:
 
     # Variante sem segredos e sem google-services: play + prod + debug.
     - name: Assemble Halis Mensagens (playProdDebug, arm64)
-      run: ./gradlew :app:assemblePlayProdDebug
+      run: ./gradlew :Signal-Android:assemblePlayProdDebug
 
     - name: Upload APK
       uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
