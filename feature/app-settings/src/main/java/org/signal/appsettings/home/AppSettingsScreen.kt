@@ -69,6 +69,7 @@ object AppSettingsTestTags {
   const val ROW_DONATE = "row-donate"
   const val ROW_APPEARANCE = "row-appearance"
   const val ROW_CHATS = "row-chats"
+  const val ROW_HALIS_AI = "row-halis-ai"
   const val ROW_STORIES = "row-stories"
   const val ROW_NOTIFICATIONS = "row-notifications"
   const val ROW_PRIVACY = "row-privacy"
@@ -236,6 +237,17 @@ fun AppSettingsScreen(
             modifier = Modifier
               .selectionHighlight(selectedRoute is AppSettingsRoute.ChatsRoute || selectedRoute is AppSettingsRoute.ChatFoldersRoute)
               .testTag(AppSettingsTestTags.ROW_CHATS)
+          )
+        }
+
+        item {
+          Rows.TextRow(
+            text = stringResource(R.string.AppSettingsScreen__halis_ai),
+            icon = SignalIcons.ChatMessage.painter,
+            onClick = { onEvent(AppSettingsEvent.HalisAiClicked) },
+            modifier = Modifier
+              .selectionHighlight(selectedRoute is AppSettingsRoute.HalisAiRoute)
+              .testTag(AppSettingsTestTags.ROW_HALIS_AI)
           )
         }
 

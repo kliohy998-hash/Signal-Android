@@ -84,6 +84,7 @@ class AppSettingsViewModel(
       AppSettingsEvent.DonateLongClicked -> copySubscriberId(InAppPaymentSubscriberRecord.Type.DONATION, Snackbar.CopiedDonorSubscriberId)
       AppSettingsEvent.AppearanceClicked -> parentEventEmitter.openSection(AppSettingsRoute.AppearanceRoute.Appearance)
       AppSettingsEvent.ChatsClicked -> parentEventEmitter.openSection(AppSettingsRoute.ChatsRoute.Chats)
+      AppSettingsEvent.HalisAiClicked -> parentEventEmitter.openSection(AppSettingsRoute.HalisAiRoute.Conversation)
       AppSettingsEvent.StoriesClicked -> parentEventEmitter.openSection(AppSettingsRoute.StoriesRoute.Privacy(titleId = R.string.preferences__stories))
       AppSettingsEvent.NotificationsClicked -> parentEventEmitter.openSection(AppSettingsRoute.NotificationsRoute.Notifications)
       AppSettingsEvent.PrivacyClicked -> parentEventEmitter.openSection(AppSettingsRoute.PrivacyRoute.Privacy)

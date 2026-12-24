@@ -79,6 +79,9 @@ sealed interface AppSettingsEvent {
   /** The user tapped the internal preferences row. */
   data object InternalClicked : AppSettingsEvent
 
+  /** The user tapped the Halis AI row. */
+  data object HalisAiClicked : AppSettingsEvent
+
   /** The snackbar in [AppSettingsState.snackbar] has gone away. */
   data object SnackbarDismissed : AppSettingsEvent
 }

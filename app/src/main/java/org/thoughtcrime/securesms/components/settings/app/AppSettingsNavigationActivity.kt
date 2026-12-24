@@ -32,6 +32,7 @@ import org.thoughtcrime.securesms.components.settings.app.changenumber.registerC
 import org.thoughtcrime.securesms.components.settings.app.chats.folders.registerChatFoldersRoutes
 import org.thoughtcrime.securesms.components.settings.app.chats.registerChatsRoutes
 import org.thoughtcrime.securesms.components.settings.app.help.registerHelpRoutes
+import org.thoughtcrime.securesms.halisai.HalisAiActivity
 import org.thoughtcrime.securesms.components.settings.app.internal.registerInternalRoutes
 import org.thoughtcrime.securesms.components.settings.app.invite.registerInviteRoutes
 import org.thoughtcrime.securesms.components.settings.app.labs.registerLabsRoutes
@@ -135,6 +136,7 @@ class AppSettingsNavigationActivity : PassphraseRequiredActivity(), GooglePayCom
       AppSettingsRoute.PrivacyRoute.BlockedUsers -> Intent(this, BlockedUsersActivity::class.java)
       AppSettingsRoute.AccountRoute.OldDeviceTransfer -> Intent(this, OldDeviceTransferActivity::class.java)
       AppSettingsRoute.HelpRoute.DebugLog -> Intent(this, SubmitDebugLogActivity::class.java)
+      AppSettingsRoute.HalisAiRoute.Conversation -> Intent(this, HalisAiActivity::class.java)
       else -> return false
     }
 

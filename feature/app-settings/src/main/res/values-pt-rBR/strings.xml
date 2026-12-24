@@ -1323,4 +1323,5 @@
     <string name="AppSettingsNavigation__you_will_lose_changes">Você perderá as alterações que fez.</string>
     <!-- Button in a dialog that throws away unsaved edits and leaves the screen they were made on in settings -->
     <string name="AppSettingsNavigation__discard">Descartar</string>
+<string name="AppSettingsScreen__halis_ai">IA do Halis</string>
 </resources>

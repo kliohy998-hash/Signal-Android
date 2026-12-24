@@ -126,6 +126,13 @@ sealed interface AppSettingsRoute : Parcelable, DetailNavKey {
 
   @Serializable
   @Parcelize
+  sealed interface HalisAiRoute : AppSettingsRoute {
+    @Serializable
+    data object Conversation : HalisAiRoute
+  }
+
+  @Serializable
+  @Parcelize
   sealed interface StoriesRoute : AppSettingsRoute {
     @Serializable
     data class Privacy(@StringRes val titleId: Int) : StoriesRoute

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="HalisAi__title">IA do Halis</string>
+  <string name="HalisAi__back">Voltar</string>
+  <string name="HalisAi__subtitle">Conversa de IA separada. Suas conversas do Signal nunca são enviadas aqui automaticamente. Um adulto configura o provedor abaixo neste aparelho; a chave API fica só neste telefone.</string>
+  <string name="HalisAi__provider_label">Nome do provedor (opcional)</string>
+  <string name="HalisAi__base_url_label">URL base</string>
+  <string name="HalisAi__model_label">Modelo</string>
+  <string name="HalisAi__api_key_label">Chave API (salva só neste aparelho)</string>
+  <string name="HalisAi__save_config">Salvar configurações</string>
+  <string name="HalisAi__saved">Configurações salvas neste aparelho.</string>
+  <string name="HalisAi__clear">Limpar conversa</string>
+  <string name="HalisAi__empty_history">Nenhuma mensagem ainda. Configure o provedor acima, salve e envie a primeira mensagem.</string>
+  <string name="HalisAi__you">Você</string>
+  <string name="HalisAi__message_hint">Digite uma mensagem…</string>
+  <string name="HalisAi__send">Enviar</string>
+  <string name="HalisAi__waiting">Aguardando o provedor…</string>
+  <string name="HalisAi__not_configured">Ainda não configurado: preencha a URL base e o modelo acima e toque em Salvar configurações. Um adulto precisa digitar as configurações do provedor neste aparelho; sem isso, nada responde.</string>
+  <string name="HalisAi__request_failed">O provedor de IA não respondeu (%1$s). Confira as configurações salvas neste aparelho e tente de novo.</string>
+</resources>

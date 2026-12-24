@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="HalisAi__title">Halis AI</string>
+  <string name="HalisAi__back">Back</string>
+  <string name="HalisAi__subtitle">Separate AI chat. Your Signal conversations are never sent here automatically. An adult configures the provider below on this phone; the API key stays only on this device.</string>
+  <string name="HalisAi__provider_label">Provider name (optional)</string>
+  <string name="HalisAi__base_url_label">Base URL</string>
+  <string name="HalisAi__model_label">Model</string>
+  <string name="HalisAi__api_key_label">API key (saved only on this phone)</string>
+  <string name="HalisAi__save_config">Save settings</string>
+  <string name="HalisAi__saved">Settings saved on this phone.</string>
+  <string name="HalisAi__clear">Clear conversation</string>
+  <string name="HalisAi__empty_history">No messages yet. Configure the provider above, save, and send the first message.</string>
+  <string name="HalisAi__you">You</string>
+  <string name="HalisAi__message_hint">Type a message…</string>
+  <string name="HalisAi__send">Send</string>
+  <string name="HalisAi__waiting">Waiting for the provider…</string>
+  <string name="HalisAi__not_configured">Not configured yet: fill in the base URL and the model above and tap Save settings. An adult needs to enter the provider settings on this phone; without that, nothing answers.</string>
+  <string name="HalisAi__request_failed">The AI provider did not answer (%1$s). Check the settings saved on this phone and try again.</string>
+</resources>
